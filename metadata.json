@@ -1,0 +1,6 @@
+{
+  "name": "Dhaka Vice VI",
+  "description": "Bangladeshi GTA 6-style 3D open-world action game featuring Dhaka streets, rickshaws, CNGs, shops, offline story mode, and real-time WebSocket multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
